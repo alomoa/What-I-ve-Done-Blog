@@ -41,7 +41,7 @@ There was still the intro missing and the drums which I would eventually move ov
 
 https://github.com/user-attachments/assets/2e6ed236-dfc1-4ec2-b287-8c35462997a6
 
-This ended up being a hell of a lot of fun. I'm mad at myself for delaying for so long. Did it eventually though; even moved to FL Studio to add some drums. The drums of which I got the music sheet from this (YouTube video)[https://www.youtube.com/watch?v=R6jbdLyynak].
+This ended up being a hell of a lot of fun. I'm mad at myself for delaying for so long. Did it eventually though; even moved to FL Studio to add some drums. The drums of which I got the music sheet from this (YouTube video)[https://www.youtube.com/watch?v=R6jbdLyynak]. Most of the percussion sounds were recordings of a guitar being hit in certain places. 
 
 
 ## Recording
